@@ -159,3 +159,9 @@ footer {
     min-width: 0;
 }
 
+::selection {
+    background-color: rgba(139, 92, 246, 0.45);
+    color: white;
+    text-shadow: none;
+}
+
